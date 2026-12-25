@@ -1,0 +1,18 @@
+{
+  "name": "ai-film-crew",
+  "version": "0.1.0",
+  "description": "A film crew for Claude Code: a director skill plus critic, prompt, continuity and sound agents for making AI films that hold together.",
+  "license": "MIT",
+  "keywords": [
+    "film",
+    "video",
+    "ai-video",
+    "storyboard",
+    "screenwriting",
+    "prompts",
+    "sound"
+  ],
+  "author": {
+    "name": "AI Film Crew contributors"
+  }
+}

@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+# Never commit people's faces, voices or renders
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.webp
+.env*
+# Your own films live here, outside the shared skill
+/films/

@@ -1,0 +1,14 @@
+{
+  "name": "ai-film-crew",
+  "owner": {
+    "name": "AI Film Crew contributors"
+  },
+  "plugins": [
+    {
+      "name": "ai-film-crew",
+      "source": "./",
+      "description": "Director skill, reviewing agents and sound crew for AI filmmaking."
+    }
+  ],
+  "description": "A director skill, reviewing agents and sound crew for AI filmmaking."
+}
